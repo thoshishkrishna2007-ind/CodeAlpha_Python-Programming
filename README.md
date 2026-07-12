@@ -1,0 +1,2 @@
+# CodeAlpha_Python Programming
+A collection of Python projects developed as part of the CodeAlpha Python Programming Internship. This repository demonstrates core Python concepts including problem-solving, object-oriented programming, file handling, automation, data structures, and user interaction through practical, real-world applications. Built to strengthen programming skills, logical thinking, and software development best practices.
