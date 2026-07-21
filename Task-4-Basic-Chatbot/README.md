@@ -1,85 +1,78 @@
-# 🤖 AI Hybrid Chatbot
+# 🤖 Basic Chatbot
 
-![Python](https://img.shields.io/badge/Python-3.x-blue)
-![OpenAI](https://img.shields.io/badge/OpenAI-API-green)
-![License](https://img.shields.io/badge/License-MIT-yellow)
+![Python](https://img.shields.io/badge/Python-3.x-blue.svg)
+![Status](https://img.shields.io/badge/Status-Completed-success)
+![License](https://img.shields.io/badge/License-MIT-yellow.svg)
 
 ---
 
-## 📌 Project Overview
+# 📌 Project Overview
 
 This project is developed as **Task 4** for the **CodeAlpha Python Programming Internship**.
 
-The AI Hybrid Chatbot combines traditional rule-based programming with modern Artificial Intelligence using the OpenAI API.
-
-The chatbot handles predefined conversations and uses ChatGPT for questions outside the predefined rules.
+The Basic Chatbot is a console-based Python application that interacts with users through predefined responses. It demonstrates the fundamentals of chatbot development using simple conditional statements.
 
 ---
 
-## ✨ Features
+# 🎯 Objective
 
-- 🤖 Rule-based chatbot
-- 🧠 ChatGPT API integration
-- 💬 Interactive conversation
-- 🔐 Secure API key management
-- 📝 Chat history logging
-- ⏰ Date and time commands
-- ⚡ Error handling
+Develop a rule-based chatbot that:
+
+- Accepts user input
+- Responds with predefined replies
+- Continues chatting until the user exits
 
 ---
 
-## 🛠 Technologies
+# ✨ Features
+
+- 🤖 Interactive chatbot
+- 💬 Predefined responses
+- 🔤 Case-insensitive input
+- 🔄 Continuous conversation
+- 🚪 Exit anytime using:
+  - bye
+  - exit
+  - quit
+- ✅ Beginner-friendly code
+
+---
+
+# 🛠 Technologies Used
 
 - Python 3
-- OpenAI API
-- python-dotenv
 
 ---
 
-## 📂 Structure
+# 📂 Project Structure
 
 ```
-AI_Hybrid_Chatbot/
-
+Basic_Chatbot/
+│
 ├── main.py
-├── requirements.txt
-├── .env.example
 ├── README.md
 ├── LICENSE
+├── requirements.txt
 └── .gitignore
 ```
 
 ---
 
-# 🚀 Setup Instructions
+# 🚀 How to Run
 
-## 1. Clone Repository
-
-```bash
-git clone https://github.com/yourusername/AI_Hybrid_Chatbot.git
-```
-
-## 2. Install Dependencies
+Clone the repository
 
 ```bash
-pip install -r requirements.txt
+git clone https://github.com/your-username/Basic_Chatbot.git
 ```
 
-## 3. Configure API Key
+Open the project
 
-Create a file:
-
-```
-.env
+```bash
+cd Basic_Chatbot
 ```
 
-Add:
-
-```
-OPENAI_API_KEY=your_api_key
-```
-
-## 4. Run Application
+Run
 
 ```bash
 python main.py
@@ -87,62 +80,64 @@ python main.py
 
 ---
 
-# 💬 Sample Output
+# 💬 Example Conversation
 
 ```
-AI HYBRID CHATBOT
+Hello! I am your Python Chatbot.
 
 You : hello
 
-Bot : Hi! Nice to meet you.
+Bot : Hello! Nice to meet you.
 
 You : how are you
 
-Bot : I'm fine, thanks!
-
-You : explain artificial intelligence
-
-Bot :
-Artificial Intelligence is the simulation
-of human intelligence in machines...
+Bot : I'm doing great! Thanks for asking.
 
 You : bye
 
-Bot : Goodbye! Have a great day
+Bot : Goodbye! Have a wonderful day.
 ```
 
 ---
 
-# 📚 Concepts Used
+# 📚 Python Concepts Used
 
 - Functions
-- Loops
+- While Loop
+- if-elif-else
+- User Input
+- String Handling
 - Conditional Statements
-- File Handling
-- API Integration
-- Environment Variables
 
 ---
 
 # 🎓 Internship
 
-CodeAlpha Python Programming Internship
+**CodeAlpha Python Programming Internship**
 
-Task 4 - Basic Chatbot
+**Task 4 – Basic Chatbot**
 
 ---
 
-# 👨‍💻 Developer
+# 👨‍💻 Developed By
 
-VENKAT THOSHISH KRISHNA
+**VENKAT THOSHISH KRISHNA**
 
 B.Tech Computer Science & Engineering
+
+Aditya College of Engineering, Madanapalle
 
 GitHub:
 https://github.com/thoshishkrishna2007-ind
 
 ---
 
+# ⭐ Support
+
+If you found this project helpful, consider giving it a ⭐ on GitHub.
+
+---
+
 # 📄 License
 
-MIT License
+This project is licensed under the MIT License.
